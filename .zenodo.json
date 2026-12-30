@@ -1,0 +1,32 @@
+{
+  "title": "All-Frequency Dirichlet and Neumann Pólya Conjecture for All Three-Dimensional Solid Spherical Wedges",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/solid-spherical-wedges-3d-polya-all-frequency",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For any opening angle alpha in (0, 2*pi], let W_{3,alpha} be the three-dimensional solid spherical wedge of volume (2/3)*alpha inside the unit ball B^3, including the slit ball W_{3,2*pi} with separate boundary faces. We prove purely analytically that both the Dirichlet Polya inequality N_D(W_{3,alpha}; Lambda) <= (alpha/(9*pi^2)) Lambda^(3/2) and the strict Neumann Polya inequality N_{N,<}(W_{3,alpha}; Lambda) >= (alpha/(9*pi^2)) Lambda^(3/2) hold for every opening angle alpha in (0, 2*pi] and every spectral threshold Lambda > 0. The proof combines form-domain variable separation with Robin boundary comparison, uniform angular counting bounds retaining the exact factor alpha/pi down to alpha -> 0+, and a quarter-step convex midpoint and trapezoid assembly together with a low-frequency radial trial bound. The discrete angular counting inequalities, quarter-step identities, Robin monotonicity, and rational threshold bounds are formalized in a standalone sorry-free Lean 4.36.0 library, with 50-digit mpmath and exact spherical Bessel boundary scans across 1,620 grid probes.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Polya conjecture",
+    "spherical wedge",
+    "Dirichlet Laplacian",
+    "Neumann Laplacian",
+    "Weyl law",
+    "Robin comparison",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,49 @@
+# Lean 4 verification log
+started_utc: 2026-12-29T16:21:21Z
+ended_utc: 2026-12-29T16:21:26Z
+command: lake build && lake env lean AxiomsCheck.lean && lake env leanchecker SphericalWedges
+
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+✔ [8/12] Built SphericalWedges.Assembly (1.3s)
+✔ [10/12] Built SphericalWedges (239ms)
+Build completed successfully (12 jobs).
+'SphericalWedges.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.le_of_sq_le_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.le_of_cube_le_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.lt_of_cube_lt_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.ratFloor_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.lt_ratFloor_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.ratFloor_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.sum_linear_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.wedge_square_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.t_minus_half_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.dirichlet_angular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.neumann_angular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.layer_cake_sum' depends on axioms: [propext, Quot.sound]
+'SphericalWedges.dirichlet_midpoint_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.neumann_trapezoid_sum_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.c_cube_rational_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.neumann_large_z_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.radial_trial_quotient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.robin_strict_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.small_z_deriv_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.small_z_L_lt_18_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.small_z_endpoint_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.neumann_small_z_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.angular_counting_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.dirichlet_wedge_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.neumann_wedge_large_z_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SphericalWedges.neumann_wedge_small_z_master' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEANCHECKER_EXIT=0
+
+# Lean source SHA-256 tree
+01e24cc38c99681303579af1feaebb8c44cbd0767bb4e7f44e6051618565c39d  ./AxiomsCheck.lean
+5c5e4f2a487607c429d2e8cbafb723752465f07bbee3082f7ebc2eb10fc21eaf  ./SphericalWedges.lean
+1625ff0e607e4f58a2ce13aeea2e3ac1dc123f130dba2edafb14675c60ee77de  ./SphericalWedges/AngularCounting.lean
+86bd06f36babb3cfdf94a9e64a07517d92aaf585afc69cd6c5f07e7f816612b4  ./SphericalWedges/Assembly.lean
+686811b2fc9633be16691d676957216305d405b9c4499f7f012088d4cf204812  ./SphericalWedges/Basic.lean
+022edaf3aeed831881d2fad85cafefc6ad6189927a584f2a6196fab837510cf5  ./SphericalWedges/QuarterStep.lean
+2ea547fc28fa89b94f64d98a6422d4acb5a7b49d16c49d9d6caee41c3bd3b87b  ./lake-manifest.json
+c073dd32091c348a75dcb202f68e65f1e048000c88ab1064339694466c277500  ./lakefile.toml
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  ./lean-toolchain

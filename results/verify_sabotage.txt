@@ -1,0 +1,9 @@
+=== 4. Paired Controls and 6-Target Sabotage Suite ===
+  [PASS] Positive controls: H_D(1/4, 10) and H_N(1/1000, 10) satisfy exact bounds
+  [PASS] S1 (drop -1/4 in H_N at y=1/4, exact rational): REJECTED
+  [PASS] S2 (false -1/4 tightening on H_D at a=2, y=1, exact rational): REJECTED
+  [PASS] S3 (unjustified z >= 1 threshold in trapezoid surplus, exact rational): REJECTED
+  [PASS] S4 (loose small-z endpoint L=4 instead of L=18/5, exact rational): REJECTED
+  [PASS] S5 (omit k=0 constant Neumann mode at Lambda=1, spectral check): REJECTED
+  [PASS] S6 (periodic gluing of phi=0,2*pi adds k=0 mode at Lambda=pi^2: count 1 != true slit count 0 since j_{1,1} ~ 3.8317 > pi = j_{1/2,1}): REJECTED
+ALL 6/6 SABOTAGE TARGETS CLEANLY REJECTED [PASS]

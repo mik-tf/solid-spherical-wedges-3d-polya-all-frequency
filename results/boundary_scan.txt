@@ -1,0 +1,21 @@
+Numerical Spherical Bessel Boundary-Hypothesis Scan
+Paper: All-Frequency Dirichlet and Neumann Polya Conjecture for All Three-Dimensional Solid Spherical Wedges
+Date: 2026-12-29
+
+Boundary hypotheses tested:
+  - Opening angle domain alpha in (0, 2*pi] (a = alpha/pi in (0, 2]): extreme narrow wedges (1e-4, 0.01), rational/irrational angles, hemisphere (pi), reentrant (3*pi/2), and slit ball (2*pi-1e-4, 2*pi).
+  - Energy domain Lambda in (0, 5000] (z = sqrt(Lambda) in (0, 70.7107]): low-frequency trial regime 0 < z <= 6, seam z = 6 (Lambda = 36), and large-z regime z >= 6.
+  - Theorem 1 (Dirichlet) and Theorem 2 (strict Neumann with constant mode at Lambda = 0): checked at all 1,629 grid points and all spectral jump clusters.
+
+  alpha=1e-4     : N_D_eigs=    0, max(N_D/W)=0.000000 (at L=   0.000), N_N_eigs=  644, min(N_{N,<}/W)=1617.979876 (at L=5000.000), end(5000)=1617.979876
+  alpha=0.01     : N_D_eigs=    0, max(N_D/W)=0.000000 (at L=   0.000), N_N_eigs=  644, min(N_{N,<}/W)=16.179799 (at L=5000.000), end(5000)=16.179799
+  alpha=pi/6     : N_D_eigs= 1686, max(N_D/W)=0.814827 (at L=4877.242), N_N_eigs= 2519, min(N_{N,<}/W)=1.204345 (at L=4905.347), end(5000)=1.208695
+  alpha=pi/3     : N_D_eigs= 3659, max(N_D/W)=0.884556 (at L=4877.242), N_N_eigs= 4700, min(N_{N,<}/W)=1.122870 (at L=4905.347), end(5000)=1.127604
+  alpha=pi/2     : N_D_eigs= 5636, max(N_D/W)=0.908463 (at L=4877.242), N_N_eigs= 6884, min(N_{N,<}/W)=1.096205 (at L=4905.347), end(5000)=1.101053
+  alpha=pi       : N_D_eigs=11571, max(N_D/W)=0.932701 (at L=4877.242), N_N_eigs=13438, min(N_{N,<}/W)=1.069593 (at L=4444.016), end(5000)=1.074662
+  alpha=3*pi/2   : N_D_eigs=17525, max(N_D/W)=0.936991 (at L=4820.906), N_N_eigs=19981, min(N_{N,<}/W)=1.065279 (at L=5000.000), end(5000)=1.065279
+  alpha=2*pi-1e-4: N_D_eigs=23465, max(N_D/W)=0.941291 (at L=4974.027), N_N_eigs=26554, min(N_{N,<}/W)=1.061283 (at L=4994.725), end(5000)=1.061804
+  alpha=2*pi     : N_D_eigs=23465, max(N_D/W)=0.941294 (at L=4973.965), N_N_eigs=26554, min(N_{N,<}/W)=1.061267 (at L=4994.724), end(5000)=1.061787
+  Seam z=6 (Lambda=36) Dirichlet counts: [0, 0, 0, 0, 1, 3, 4, 6, 6]; Neumann (<36) counts: [7, 7, 7, 9, 11, 18, 22, 29, 29]
+  [PASS] Total grid probes=1629, Dirichlet jump checks=28557, Neumann jump checks=33566; alpha=1e-4 keeps N_D=0 and N_N>=644 via k=0, n>=0
+Status: PASS

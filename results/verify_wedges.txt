@@ -1,0 +1,5 @@
+=== 1. Exact Rational Verification (fractions.Fraction) ===
+  [PASS] Uniform angular bounds across 1736 distinct exact (a, y) pairs (1792 grid visits): min(a*y^2/2 - H_D)=0.000000, min(H_N - a*(y^2-1/4)/2)=0.000000
+  [PASS] Large-z (z >= 6) rational surplus: c < 89/100, X(1/4)/z >= 241/330, surplus - penalty = (21781/290400)*(z-6)^2 + (59293/72600)*(z-6) + (97411/48400) > 0
+  [PASS] Small-z (0 < z <= 6) endpoint check: (L+1)^2/(L*(2L+3)^3) at L=18/5 is 0.00553876 > (2/27)^2 = 0.00548697
+ALL EXACT RATIONAL CHECKS PASSED
