@@ -1,8 +1,10 @@
 # All-Frequency Dirichlet and Neumann Pólya Conjecture for All Three-Dimensional Solid Spherical Wedges
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774934.svg)](https://doi.org/10.5281/zenodo.25774934)
+
 Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774934](https://doi.org/10.5281/zenodo.25774934). Preprint. CC BY 4.0.*
 
 Purely analytical proof of both the Dirichlet and strict Neumann Pólya eigenvalue-counting inequalities across all opening angles $\alpha \in (0, 2\pi]$ and all spectral thresholds $\Lambda > 0$ on three-dimensional solid spherical wedges $W_{3,\alpha} = \{(r, \theta, \phi) \in B^3 : 0 < r < 1,\, 0 < \theta < \pi,\, 0 < \phi < \alpha\}$.
 

@@ -2,7 +2,7 @@
 title: "All-Frequency Dirichlet and Neumann Pólya Conjecture for All Three-Dimensional Solid Spherical Wedges"
 author: "Michaël Perreault"
 description: "Purely analytical proof of Dirichlet and strict Neumann Polya eigenvalue-counting inequalities for all 3D solid spherical wedges W_{3,alpha} (alpha in (0, 2*pi], Lambda > 0, including the slit ball alpha = 2*pi) via Robin comparison, uniform angular bounds, quarter-step quadrature, and standalone Lean 4."
-date: "2026-12-29"
+date: "2026-12-30"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -36,7 +36,7 @@ First, form-domain separation on $H_0^1(W_{3,\alpha})$ and $H^1(W_{3,\alpha})$ y
 
 **MSC 2020.** 35P15 (primary); 35P20, 58J50, 35J05 (secondary).
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774934](https://doi.org/10.5281/zenodo.25774934). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -419,7 +419,7 @@ Theorems \ref{thm.dirichlet} and \ref{thm.neumann} apply to three-dimensional so
 
 # Code and data availability {#sec.data}
 
-The code and data are archived at https://github.com/mik-tf/solid-spherical-wedges-3d-polya-all-frequency; the archived DOI is added in version 1.0.1. Verification scripts (`code/verify_wedges.py`), figure scripts (`figures/make_figures.py`), Lean 4.36.0 sources (`lean/`), archived check outputs (`results/`), and the plain-language companion (`intro/intro.md`) accompany this manuscript.
+The code and data are archived at https://github.com/mik-tf/solid-spherical-wedges-3d-polya-all-frequency (DOI: 10.5281/zenodo.25774934). Verification scripts (`code/verify_wedges.py`), figure scripts (`figures/make_figures.py`), Lean 4.36.0 sources (`lean/`), archived check outputs (`results/`), and the plain-language companion (`intro/intro.md`) accompany this manuscript.
 
 # Acknowledgements {#sec.ack}
 
